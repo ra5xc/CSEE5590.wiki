@@ -4,7 +4,6 @@
 This course is being offered in University of Missouri-Kansas City in Spring 2018.
 The wiki presents the first python lab assignment for the course. 
 
-The assignment focuses on to make one familiar with python basic topics. 
 **Question 1**
 For any web application login, the user password need to be validated against database rules. For My UMKC web application following are the criteria for valid password:
              a)	The password length should be in range 6-16 characters
