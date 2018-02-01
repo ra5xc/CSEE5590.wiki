@@ -35,4 +35,34 @@ The simulation result of the code is shown below
 
 ***
 
+## Problem 2
+
+Write a Python function that accepts a sentence of words from user and display the following:
+
+a) Middle word
+
+b) Longest word in the sentence
+
+c) Reverse all the words in sentence
+
+### Approach
+For this problem we need to create 4 different functions.
+* Function to get the middle word (middle_word)
+*  Function to get the longest word (longest_word)
+*  Function to reverse the word (reverse_word)
+*  Main function (main)
+
+
+The function middle_word will print the middle word of the sentence. First it would check the
+length of the string, if it is 1 or 2 then it would print all of the string else it would check if the len of
+the string is odd or even. If the length is even there will be 2 middle words. whereas if the length is
+odd there would be one middle word.
+
+The function longest_word would print the check length of each of the sub-string and store the
+length and the sub-string inside an array and then sort it. So the last item would give us the longest
+sub-string. The second loop in the function would check if we have more than one sub-string. If so it
+would print out all the them.
+
+The simulation result of the code is shown below
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/Problem_2.py)
 
