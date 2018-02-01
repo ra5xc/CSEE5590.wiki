@@ -105,3 +105,7 @@ uncommon students.
 
 The code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/Problem_4.py)
 The simulation result of the code is shown below![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/problem4.png)
+
+***
+
+Full report on Assignment 1 can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/rohita_assignment1.pdf)
