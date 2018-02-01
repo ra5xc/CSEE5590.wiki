@@ -108,4 +108,4 @@ The simulation result of the code is shown below![](https://github.com/ra5xc/CSE
 
 ***
 
-Full report on Assignment 1 can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/rohita_assignment1.pdf)
+Full report on Assignment 1 can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/Rohita_Assignment1_report.pdf)
