@@ -64,5 +64,4 @@ sub-string. The second loop in the function would check if we have more than one
 would print out all the them.
 
 The code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/Problem_2.py)
-The simulation result of the code is shown below
-![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/Problem_2.py)
+The simulation result of the code is shown below![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/problem2.png)
