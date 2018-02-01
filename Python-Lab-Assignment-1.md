@@ -81,3 +81,27 @@ triplets. The range for each of the loops vary as we don’t want the combinatio
 
 The code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/Problem_3.py)
 The simulation result of the code is shown below![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/problem3.png)
+
+***
+
+## Problem 4
+
+Consider the following scenario. You have a list of students who are attending class "Python"
+and another list of students who are attending class "Web Application".
+Find the list of students who are attending both the classes. Also find the list of students who
+are not common in both the classes. Print it.
+
+### Approach
+For this problem we need to create 3 function:
+*  To calculate the common students in both the classes (common_students)
+*  To calculate the uncommon students in both the classes (not_common_students)
+*  Main (main)
+To calculate the common students, we create two loops, one to iterate through list of students in python class and other for web application class. We take each item from python class and check if it is present in web application class. If present we store it in an array.
+
+To calculate the uncommon students we create two loops, one to iterate through list of students in python class and other for web application class. We take each item from python class and check if it is present in web application class. If not present we store it in an array. The same iteration is done for web application class to check if the item in web application class is present in python class. If not than store it the same array where the items from python class which were not present in web application class were stored.
+
+The total students list attending both the classes is calculated by adding the common students and
+uncommon students.
+
+The code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/Problem_4.py)
+The simulation result of the code is shown below![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/problem4.png)
