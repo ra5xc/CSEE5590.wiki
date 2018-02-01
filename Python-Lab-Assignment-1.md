@@ -65,3 +65,19 @@ would print out all the them.
 
 The code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/Problem_2.py)
 The simulation result of the code is shown below![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/problem2.png)
+
+***
+## Problem 3
+
+Given a list of n number, write a Python program to find triplets in the list which gives the
+sum of zero.
+
+### Approach
+
+Since we need to find triplets, so we will need to use three loops to iterate through the list of the
+numbers. At the same time we need to make sure that the combination is not repeated. For this
+problem a function triplets has been defined which would run the loops to find the combination of
+triplets. The range for each of the loops vary as we don’t want the combinations to be repeated
+
+The code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/Problem_3.py)
+The simulation result of the code is shown below![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/problem3.png)
