@@ -28,7 +28,7 @@ the password. If the password does not satisfy any of the criteria, it would dis
 has not been satisfied and would ask the user if he wants to continue. If the user wants to continue,
 user would be asked to input the password again and repeat the process. While loop has been used in the code to check for validity for each of the functions.
 
- The code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/Problem%201.py)
+ The code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/Problem_1.py)
  
 The simulation result of the code is shown below
 ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/problem1.png)
