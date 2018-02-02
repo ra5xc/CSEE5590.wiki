@@ -1,5 +1,5 @@
-* Name : Rohit Abhishek.
-        PhD Student in Telecommunication and Networking department in
+* Name : Rohit Abhishek
+      
         University of Missouri-Kansas City
 
 
