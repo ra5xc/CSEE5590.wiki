@@ -6,6 +6,6 @@ does not fit the password criteria, he is asked if he wants to continue to enter
 So the user can keep on entering the password till the criteria is met.
 * Problem 2: The program calculates the middle word, longest word and also reverses all the words
 in the string.
-  * Problem 3: The program calculate the triplets in the list which gives a sum of zero
- *  Problem 4: This program calculates the common student, uncommon and total students who are
+* Problem 3: The program calculate the triplets in the list which gives a sum of zero
+* Problem 4: This program calculates the common student, uncommon and total students who are
 attending two different classes
