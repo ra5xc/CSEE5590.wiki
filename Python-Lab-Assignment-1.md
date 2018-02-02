@@ -1,3 +1,5 @@
+Full report on Assignment 1 can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%201/rohita_assignment1.pdf)
+
 ## Problem 1
 For any web application login, the user password need to be validated against database rules.
 For My UMKC web application following are the criteria for valid password:
