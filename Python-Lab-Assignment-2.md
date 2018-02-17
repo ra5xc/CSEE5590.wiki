@@ -67,3 +67,54 @@ Below is the output
 ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/output-q1.png)
 
 ## Problem 2
+With any given number n, in any mobile , there is contact list. Create a list of contacts and then
+prompt the user to do the following:
+
+a)Display contact by name
+
+b)Display contact by number
+
+c)Edit contact by name
+
+d)Exit
+
+Based on the above scenario, write a single program to perform the above the operations.Each
+time an operation is performed on the list, the contact list should be displayed
+
+**Approach**
+
+In this question we need to create a program which would a)display contact by name b) display contact
+by number c)edit contact by name d)exit ; based on the option selected by the user. So for this we
+need to create 9 functions. Fist the user would be asked if he wants to create a new contact list or use
+an existing one. Then the user would be asked what does he want to do. Based on the option selected
+by the user, the particular function would be simulated.
+
+Full code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/Question-2-rohit.py)
+
+Function display_contact_name will be used to display the contact names.
+
+Function display_contact_number would display the contact number along with the names.
+This function would display contact numbers and names only for those contacts whose number exists.
+
+Function edit_contact_by_name will edit the contact by name. First it would call the function
+number_of_contacts_with_same_name to check how many contact are there with the same name. If
+there are no contact with the name, it would output "Contact not found" and would ask if the user
+wants to try again. Also if it sees there are more than one contact with the same name, it would ask
+the user to enter either a mobile number or email address to go through second level of verification.
+The it would call function edit_details_by_mobile_email to ask edit the contact using mobile number
+or email. The code for the function is shown below
+
+Function edit_details_by_mobile_email
+This function will be called if there are more than one contact with the same name. The user would
+be asked to enter either mobile number or email address. They do not need to specify whether it is
+mobile or email. The function would automatically detect it. At the same time this function would
+also check if the enter email is valid or not.
+
+Function edit_details
+This function would edit the details based on the name. So this function would be called only if unique
+user is present. It would ask the user what details needs to be edited and base on the input it would
+edit the details. This function would also check for the validity of the email address.
+
+Function total_contacts_with_same_name
+This function is used to see how many contacts are present with the same name.
+
