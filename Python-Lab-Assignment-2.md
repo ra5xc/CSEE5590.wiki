@@ -133,3 +133,61 @@ The flowchart can be found below.
 
 The output is shown below
 ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/output-q2.png)
+
+## Problem 3
+Write a python program to create any management system. The program should fulfill the following
+requisite. Should have atleast five classes.
+
+Should have _init_ constructor in all the classes
+
+Should show inheritance atleast once
+
+Should have one super call
+
+Use of self is required
+
+Use at least one private data member
+
+Use multiple Inheritance atleast once
+
+Create instances of all classes and show the relationship between them.
+
+Your submission code should point out where all these things are present.
+
+**Approach**
+For this problem, I have created 7 classes:
+ * Conference
+*  Name
+*  Authors
+*  Registration
+*  OrganizingCommittee
+*  TechnicalProgrammeCommitte
+*  Programme
+All classes have _init_ constructors. Class Conference for the conference name.
+
+The full code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/Question-3-rohit.py)
+
+Name Class for person’s first and last name.
+
+Authors class will inherit from Name class and will be used for Author’s first name, last name and
+track information.
+
+Registration class will show multiple inheritance from Authors and Conference classes. It will also
+have a data member to count the number of registrations. Here the registration number will be a
+private data attribute.
+
+OrganizingCommittee class will show multiple inheritance from Conference and Name classes. and
+will be used organizing committee details and their role.
+
+TechnicalProgrammeCommitte class will show multiple inheritance from Conference and Name
+classes. and will be used tpc details and their tracks.
+
+Programme class will show multiple inheritance from Conference and will be used for program
+name and schedule.
+
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/class_inheritance.png)
+
+Below is the output 
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/output-q3.png)
+
+
