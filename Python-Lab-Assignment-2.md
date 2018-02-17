@@ -239,7 +239,7 @@ The performance is limited when we have lot of items in the dictionary.
  then it tends to make the program more complex and slower as compared to using functions. Classes
  are not recommended if they just have static method.
 
-* In problem 5 Numpy has limitations over finding the most frequent items. If they are multiple
+* In problem 4 Numpy has limitations over finding the most frequent items. If they are multiple
  items with same frequency, it would display only one. So we have to create multiple arrays to find
  multiple most frequent elements . For larger items, this poses a limitation. It would increase the
  complexity and as a result the processing time would be more.
