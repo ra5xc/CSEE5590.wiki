@@ -226,20 +226,20 @@ I would highly suggest to read the report before executing the code to better un
 functionality of the codes. The report can be downloaded from my git as well.
 
 # Limitation
-In problem 1 we are using dictionary, which uses hashing process, so it takes up lot of space if we
+* In problem 1 we are using dictionary, which uses hashing process, so it takes up lot of space if we
 have lots of items. Using list of lists would have been better as we are iterating through items. Its
 easier for a user to enter a bad hash function when the dictionary is large. The insert time is more.
 The performance is limited when we have lot of items in the dictionary.
 
-In problem 2 we are using list of dictionaries, which again faces the issues as in problem 1. The
-performance, time complexity and memory would be limitation as the size increases.
+* In problem 2 we are using list of dictionaries, which again faces the issues as in problem 1. The
+ performance, time complexity and memory would be limitation as the size increases.
 
-In problem 3 The use of Class completely depends on how many and what kind of scenarios/data
-needs to be processed. If we are processing highly related set of datas, then class maybe useful. If not,
-then it tends to make the program more complex and slower as compared to using functions. Classes
-are not recommended if they just have static method.
+* In problem 3 The use of Class completely depends on how many and what kind of scenarios/data
+ needs to be processed. If we are processing highly related set of datas, then class maybe useful. If not,
+ then it tends to make the program more complex and slower as compared to using functions. Classes
+ are not recommended if they just have static method.
 
-In problem 5 Numpy has limitations over finding the most frequent items. If they are multiple
-items with same frequency, it would display only one. So we have to create multiple arrays to find
-multiple most frequent elements . For larger items, this poses a limitation. It would increase the
-complexity and as a result the processing time would be more.
+* In problem 5 Numpy has limitations over finding the most frequent items. If they are multiple
+ items with same frequency, it would display only one. So we have to create multiple arrays to find
+ multiple most frequent elements . For larger items, this poses a limitation. It would increase the
+ complexity and as a result the processing time would be more.
