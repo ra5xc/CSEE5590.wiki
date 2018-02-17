@@ -63,3 +63,7 @@ for the same is provided below.
 Below is the Flowchart
 ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/q-1_flowchart.png)
 
+Below is the output
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/output-q1.png)
+
+## Problem 2
