@@ -116,5 +116,20 @@ user is present. It would ask the user what details needs to be edited and base 
 edit the details. This function would also check for the validity of the email address.
 
 Function total_contacts_with_same_name
-This function is used to see how many contacts are present with the same name.
+This function is used to see how many contacts are present with the same name.This function is used to check the validity of the input email address. It will make use of module validate_email to check the validity.
 
+Function main
+This is main function which would ask if the user wants to create a new contact list or use an existing
+one. Then based on the user’s input, it would call different corresponding functions. This function
+would also create a list of contact incase the user chooses to create one.
+
+
+Function user_choice
+This function would be used to ask the user their choice and then based on the choice, it would call
+different corresponding functions.
+
+The flowchart can be found below.
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/q-2_flowchart.png)
+
+The output is shown below
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/output-q2.png)
