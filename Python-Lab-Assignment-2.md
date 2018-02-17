@@ -190,4 +190,56 @@ name and schedule.
 Below is the output 
 ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/output-q3.png)
 
+## Problem 4
+Using Numpy create random vector of size 15 having only Integers in the range 0 -20. Write a
+program to find the most frequent item/value in the vector list.
 
+**Approach**
+In this program, we need to randomly generate random vector of size 15 and then print the value
+whose frequency is the most. For this we need to create two functions. One function would generate
+the random vector, and other would be use to find the frequency.
+
+Full code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/Question-4-rohit.py)
+
+Function random_array will be used to generate random vector of size 15. The code is shown
+below.
+
+Function most_frequent_value will be used to find the most frequent value. The approach
+would be to find the most frequent value by using the function np.bincount().argmax() . However this
+won’t display if there are more than one most frequent items. So we need to create an array of unique
+items and then check the frequency of each item in the vector list.
+
+Below is the flowchart
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/q-4_flowchart.png)
+
+Below is the output
+
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%202/output-q4.png)
+
+# Deployment
+For deployment of the code, the following process should be followed:
+*  Install python on your system. It can be download from https://www.python.org/downloads/
+*  Download the code from my git. (https://github.com/ra5xc/CSEE5590/tree/master/Assignment%202)
+*  Import libraries validate_email, random, numpy, time
+*  Execute the code using python
+I would highly suggest to read the report before executing the code to better understand the
+functionality of the codes. The report can be downloaded from my git as well.
+
+# Limitation
+In problem 1 we are using dictionary, which uses hashing process, so it takes up lot of space if we
+have lots of items. Using list of lists would have been better as we are iterating through items. Its
+easier for a user to enter a bad hash function when the dictionary is large. The insert time is more.
+The performance is limited when we have lot of items in the dictionary.
+
+In problem 2 we are using list of dictionaries, which again faces the issues as in problem 1. The
+performance, time complexity and memory would be limitation as the size increases.
+
+In problem 3 The use of Class completely depends on how many and what kind of scenarios/data
+needs to be processed. If we are processing highly related set of datas, then class maybe useful. If not,
+then it tends to make the program more complex and slower as compared to using functions. Classes
+are not recommended if they just have static method.
+
+In problem 5 Numpy has limitations over finding the most frequent items. If they are multiple
+items with same frequency, it would display only one. So we have to create multiple arrays to find
+multiple most frequent elements . For larger items, this poses a limitation. It would increase the
+complexity and as a result the processing time would be more.
