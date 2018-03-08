@@ -1,4 +1,4 @@
-###  Question 1
+## Question 1
 Pick any dataset from the dataset sheet in class sheet and make one prediction model using your imagination with Linear Discriminant Analysis.
 ***
 
@@ -15,7 +15,7 @@ If the predictors are multivariate Gaussian, LDA is optimal whereas logistic reg
 Logistic regression is more robust to gross outliners because it relies on fewer assumptions where as LDA is not. As LDA uses more information about the data, it tends to estimate the parameters more efficiently as compare to logistic regression
 On the other hand, LDA is not robust to gross outliers.  Because logistic regression relies on fewer assumptions, it seems to be more robust to non-Gaussian type of data.
 ***
-###  Question 2
+## Question 2
 Implement  Support Vector Machine classification, 
 * Choose one of the dataset using the datasets features in the scikit -learn
 * Load the dataset
@@ -31,7 +31,7 @@ So here we need to import the datasets, then split the data into testing and tra
 
 
 
-###  Question 3
+## Question 3
  Write a program to take an Input file. 
 Use the simple approach below to summarize a text file:
 * Read the file
@@ -47,9 +47,7 @@ First, we need to open the input file and read it. Then lemmatization will be do
 ***
 
 
-
-
-###  Question 4
+## Question 4
 Report your views on the k nearest neighbor algorithm when we change the K how it will affect the accuracy. Provide a good justification about the changes of the accuracy when we change the amount of K.
 For example: compare the accuracy when K=1 and K is a big number like 50, why the accuracy will change
 ***
