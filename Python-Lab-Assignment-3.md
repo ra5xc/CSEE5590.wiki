@@ -53,3 +53,6 @@ For example: compare the accuracy when K=1 and K is a big number like 50, why th
 ***
 
 For this question we first need to write a code for k nearest neighbor. Then we need to test the accuracy by changing the values of k. I have tested the accuracy for both without and with cross validation. For without cross validation the k range is from 1 to 150 whereas for cross validation it ranges from 1 to 120. 
+***
+
+The complete report along with the codes can be found [here](https://github.com/ra5xc/CSEE5590/tree/master/Assignment%203)
