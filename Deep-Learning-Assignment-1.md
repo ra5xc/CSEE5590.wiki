@@ -140,7 +140,7 @@ The behavior is shown in the below graph
 ### CONCLUSION
 In this assignment we implemented the logistic regression using tensor flow. The tensorboard graph was presented. The model was evaluated and compared by changing different parameters. The effects of learning rate with respect to the loss and effect of epoch with respect to the weight change was discussed. The maximum accuracy of 87.73% was achieved using epoch of 150 and learning rate of 0.1.
 
-REFERENCES
+## REFERENCES
 https://towardsdatascience.com/understanding-learning-rates-and-how-it-improves-performance-in-deep-learning-d0d4059c1c10
 https://towardsdatascience.com/epoch-vs-iterations-vs-batch-size-4dfb9c7ce9c9
 https://www.sas.com/en_us/insights/analytics/deep-learning.html
