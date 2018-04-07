@@ -14,3 +14,6 @@ In this assignment, we need to implement logistic regression. The dataset which 
 * Learning rate: This hyper parameter guides the optimizer by determining rate of change of the weights and the coefficients. Low learning rate means the training is more reliable, but the optimization time would be more as the steps would be small. Contrary to this, high learning rate means non-convergence or divergence of the training. Here the loss is worse as the optimizer exceeds the minimum.
 * Epoch is the number of iterations for training the model i.e. the number of iterations for the algorithm. The more the number of training epochs, the better would be the local minimum.
 * Batch size indicates the number of training samples used in each iteration. Larger the batch size, the more accurate will be the estimate of the gradient and vice-versa.
+## DATASETS
+The dataset used for this problem is MNIST dataset.
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%204/images/Screen%20Shot%202018-04-06%20at%207.20.27%20PM.png)
