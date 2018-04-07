@@ -25,31 +25,31 @@ In this assignment, we need to implement logistic regression. The dataset which 
 
 
 
-### Importing the libraries and downloading the dataset
+* Importing the libraries and downloading the dataset
  
 ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%204/images/Picture1.png)
 
-### Extracting and loading the dataset to folder data. One hot vector is being used for each label here.
+* Extracting and loading the dataset to folder data. One hot vector is being used for each label here.
 
  ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%204/images/Picture2.png)
 
-### Defining the parameters for logistic regression
+* Defining the parameters for logistic regression
  ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%204/images/3.png)
-* Learning rate: This hyper parameter guides the optimizer by determining rate of change of the weights and the coefficients. Low learning rate means the training is more reliable, but the optimization time would be more as the steps would be small. Contrary to this, high learning rate means non-convergence or divergence of the training. Here the loss is worse as the optimizer exceeds the minimum. 
-* Epoch is the number of iterations for training the model i.e. the number of iterations for the algorithm. The more the number of training epochs, the better would be the local minimum.
-* Batch size indicates the number of training samples used in each iteration. Larger the batch size, the more accurate will be the estimate of the gradient and vice-versa.
+* * Learning rate: This hyper parameter guides the optimizer by determining rate of change of the weights and the coefficients. Low learning rate means the training is more reliable, but the optimization time would be more as the steps would be small. Contrary to this, high learning rate means non-convergence or divergence of the training. Here the loss is worse as the optimizer exceeds the minimum. 
+* * Epoch is the number of iterations for training the model i.e. the number of iterations for the algorithm. The more the number of training epochs, the better would be the local minimum.
+* * Batch size indicates the number of training samples used in each iteration. Larger the batch size, the more accurate will be the estimate of the gradient and vice-versa.
 
-### The next step is to create the placeholders for features and labels
+* The next step is to create the placeholders for features and labels
 
  ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%204/images/4.png)
 
 The shape of each image in the dataset is 784 (28X28). So, for each image, a tensor of 1X784 will be used. As each image would be represented by integer, there would be 10 classes for each image (0-9).
 
-### Defining the weights and the bias.
+* Defining the weights and the bias.
   
 ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%204/images/5.png)
 
-### Constructing the model
+* Constructing the model
 
  ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%204/images/6.png)
 
@@ -63,16 +63,16 @@ The c_function indicates the cross-entropy function.
 
 It is used for logarithmic computation for each element of y. After which each element of y is multiplied with tf.log of the softmax.
 The optimizer function is used for initialization of the Optimizer. It is used to implement the gradient descent algorithm. The cross-entropy function is called here as a parameter and is minimized by the minimize () method. It comprises of computer_gradients() and apply_gradients() methods.
-### The below codes are used for evaluation of the model and testing if the label was prediction correctly. tf.argmax(prediction,1)  function is used to get the index along with some axis for the highest entry in the tensor. So it gives the label which is most suited according to the algorithm where as tf.argmax(y_placeholder,1) is used for prediction of the label whether it matches or not.
+* The below codes are used for evaluation of the model and testing if the label was prediction correctly. tf.argmax(prediction,1)  function is used to get the index along with some axis for the highest entry in the tensor. So it gives the label which is most suited according to the algorithm where as tf.argmax(y_placeholder,1) is used for prediction of the label whether it matches or not.
 
 ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%204/images/9.png)
  
 
-### The below code is used for training the dataset. Then the variables are initialized, and the training cycle is run. It loops over all the batches and the optimization and the loss is calculated for each batch size. Then the average of the loss is calculated, and the values of each epoch step is displayed.
+* The below code is used for training the dataset. Then the variables are initialized, and the training cycle is run. It loops over all the batches and the optimization and the loss is calculated for each batch size. Then the average of the loss is calculated, and the values of each epoch step is displayed.
 
  ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%204/images/10.png)
 
-### The below code is used for testing the model and then calculates the accuracy of the model and print the accuracy.
+* The below code is used for testing the model and then calculates the accuracy of the model and print the accuracy.
 
  ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%204/images/11.png)
 
