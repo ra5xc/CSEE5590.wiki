@@ -1,3 +1,4 @@
+The code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%204/dl_a1.py)
 ## INTRODUCTION
 Deep learning is a way of creating a model wherein the model learns to perform human-like tasks related to speech, sound or images. By setting up basic parameters related to the data, it trains the machine to perform a self-learning by pattern recognition using layer processing. Using Deep Learning an accuracy of 99.7% can be achieved.
 Deep learning is laying the foundation of Artificial Intelligence (AI). Using the techniques of deep learning the ability to classify, recognize, describe and detect has been improved. Siri, Alexa, Cortana, chatbots systems are being powered, in part, by deep learning
