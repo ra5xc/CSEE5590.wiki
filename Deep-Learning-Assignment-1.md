@@ -6,3 +6,5 @@ Logistic Regression is a statistical Binary Classification method for data analy
 ## OBJECTIVE
 In this assignment, we need to implement logistic regression. The dataset which has been used for this problem in MNIST datasets which consists of handwritten digits. It has 60000 examples of training datasets and 10000 examples of test set. After the logistic regression is applied, the graph is shown in Tensor Board. After that the results have been compared and analyzed by changing the different hyper parameters.
 
+## APPROACHES/METHODS AND WORKFLOW
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%204/images/Screen%20Shot%202018-04-06%20at%207.13.39%20PM.png)
