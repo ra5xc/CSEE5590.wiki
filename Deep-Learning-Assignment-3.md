@@ -48,7 +48,7 @@ The datasets contain around 1.68 million training entities and 210,000 testing e
 
 ### Code
 Here first we define the hyperparameters followed by loading the data. Then the data is processed and cleaned. After that the data is split to test and find the deviation. Then the model is defined followed by iterating through each epoch to find the accuracy and the loss.
-The full code can be found below along with the parameters used:
+The full code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/cnn.py) along with the parameters used:
 
  
  
@@ -63,7 +63,7 @@ Accuracy: 71.42%
 ### Code
 Here first we define the hyperparameters. Then we are defining the rnn model where the features, label and modes are passed on as a parameter via the main function. Here the softmax function is used and the accuracy is calculated. We are using AdamOptimizer here for optimization. Then the main function is defined where the testing and the training data is defined, the vocabulary is process, the model is built.
 
-The full code can be found below along with the parameters used:
+The full code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/rnn.py) along with the parameters used.
  
  
 
@@ -83,7 +83,7 @@ Accuracy: 15.71%
 
 ### Code
 Here first we define the hyperparameters followed by loading the data. Then the data is processed and cleaned. After that the data is split to test and find the deviation. Then the model is defined where the probability, embedding and batch embedding are specified followed by iterating through each epoch to find the accuracy and the loss.
-The full code can be found below along with the parameters used:
+The full code can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/lstm.py) along with the parameters used:
 
  
  
@@ -121,7 +121,7 @@ Test accuracy : 52.552378 %
 For image classification, we mostly use CNN. Using more than 2 hidden layer greatly increases the performance here. On the other hand, RNN is the network which has memory. Using the LSTM cells, it works very good for handwriting recognition, speech recognition or sentiment analysis.
 So, CNN will give us a better performance result as compare to RNN for the same dataset and same problem.
 
-The code used for the comparison is shown below
+The code used for the comparison can be found [here](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/cnnvsrnn.py)
  
 
 
@@ -155,6 +155,5 @@ https://github.com/tflearn/tflearn/tree/master/examples
 https://github.com/
 https://www.tensorflow.org/
 https://gist.github.com/ddaskan
-
 
 
