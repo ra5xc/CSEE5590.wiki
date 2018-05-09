@@ -39,6 +39,7 @@ The cell stores the arbitrary time interval values. The gates behave as convolut
 The objective is to implement Text Classification with CNN model, RNN model and LSTM model. Then the comparison is made among the three models to see which model is best suited to text classification. 
 # Dataset
  ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/5.png)
+
  The dataset used for this assignment is DBpedia which contains the structured content which is created from the information in the Wikipedia project. 
 The datasets contain around 1.68 million training entities and 210,000 testing entities
 
@@ -128,14 +129,21 @@ The code used for the comparison is shown below
 
 
 ### Results
- 
+ ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/6.png)
+
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/7.png)
  
 CNN is 2.94 faster for 1 Epoch
  
+ ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/8.png)
+
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/9.png)
  
 CNN is 2.94 faster for 6 Epoch
 
- 
+  ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/10.png)
+
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/11.png)
  
 CNN is 2.94 faster for 20 Epoch
 
