@@ -8,10 +8,7 @@ The CNN is comprised of learnable neurons having the capability to learn the bia
 
 2.	Pooling Layer 
 
-
-
-
- 
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/2.png) 
 Max Pooling: Filter Size 2X2, stride Size=2
 
 3.	ReLu layer
@@ -20,7 +17,7 @@ Max Pooling: Filter Size 2X2, stride Size=2
 
 ## RNN (Recurrent Neural Network)
 RNN can be defined as a class of ANN where a directed graph is formed along a sequence between the unit allowing exhibition of dynamic temporal behavior in a timely sequence manner. 
- 
+ ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/3.png)
 
 The main idea here is making use of sequential information. The assumption behind tradition NN is that the input and the outputs are independent. This is not a good idea for many tasks. The outputs and the inputs needs to be dependent on each other. In RNN the outputs are dependent on the previous computations. It makes use of memory to store information about the previous outputs. 
 
@@ -33,7 +30,7 @@ These can be defined as the building block for RNN. A single LSTM is composed of
 
 The cell stores the arbitrary time interval values. The gates behave as convolutional AN by computational activation function using a weighted sum. It stores a value for a shorter or longer period of time. The gates are used for the computation of activation function, mostly using logistics function. To control the flow of new values into the cell, input gate is used. To control how long a value remains in the cell, forget gate is used and the output gate is used to control the cell value which used for output activation computation. 
  
-
+![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/4.png)
 
 
 
@@ -41,7 +38,7 @@ The cell stores the arbitrary time interval values. The gates behave as convolut
 # Objectives
 The objective is to implement Text Classification with CNN model, RNN model and LSTM model. Then the comparison is made among the three models to see which model is best suited to text classification. 
 # Dataset
- 
+ ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/5.png)
  The dataset used for this assignment is DBpedia which contains the structured content which is created from the information in the Wikipedia project. 
 The datasets contain around 1.68 million training entities and 210,000 testing entities
 
