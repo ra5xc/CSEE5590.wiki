@@ -1,7 +1,7 @@
 # Introduction 
 ## Convolutional Neural Network
 
- 
+ ![](https://github.com/ra5xc/CSEE5590/blob/master/Assignment%206/1.png)
 The CNN is comprised of learnable neurons having the capability to learn the bias and the weights. Some input is given to each of the neurons, which follows it non-linearly after performing a dot product. It comprises of four main components
 
 1.	Convolution layer
