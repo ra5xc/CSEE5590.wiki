@@ -1,5 +1,5 @@
 ## 1.Program a new simple version game for CartPole without considering DQN
-### The code is can be found here
+##### The code is can be found here
 ### The output can be found here
 
 
